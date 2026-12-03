@@ -28,7 +28,7 @@ dependencies and installs them with `uv`.
 ## Flashing
 
 >[!NOTE]
-> [Written guide](https://dpengineering.github.io/softdev-training/deploying_pi/flash_sd_card.html)
+> [Written guide](https://dpengineering.github.io/softdev-training/deploying_pi/flash_sd_card.html)  
 > [Video here](https://www.youtube.com/watch?v=SS9zlidy0O8)
 
 Launch Imager pointed at that OS list so "DPEA Pi" appears with the Customisation
